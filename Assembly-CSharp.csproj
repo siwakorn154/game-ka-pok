@@ -57,6 +57,7 @@
     <Compile Include="Assets\scripts\Hotbar.cs" />
     <Compile Include="Assets\scripts\InventorySlot.cs" />
     <Compile Include="Assets\scripts\ItemDetailPanel.cs" />
+    <Compile Include="Assets\Hierarchy Designer\Runtime\Scripts\HierarchyDesignerFolder.cs" />
     <Compile Include="Assets\scripts\ItemData.cs" />
     <Compile Include="Assets\scripts\TestClick.cs" />
     <Compile Include="Assets\scripts\SwordAction.cs" />
